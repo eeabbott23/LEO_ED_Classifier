@@ -49,11 +49,11 @@ v1.1 (2026-07-09) — TRIED AND REVERTED, NOT ADOPTED. Sharpened
 police_and_ems to strict co-transport (mere police presence / bare EMS
 mention excluded). Motivated by 50-chart dev error analysis. Result: it
 made things WORSE on the same 50 (3-way kappa 0.519 -> 0.433; binary
-police-vs-none 0.606 -> 0.532) because it pushed the model to credit
-police LESS, whereas the primary adjudicator actually credits police
-MORE (they code police-activated/accompanied EMS psych transports as
-category 1, not 2 — contradicting the literal co-transport wording). The
-1-vs-2 boundary proved rater-idiosyncratic and ambiguous, and at n=50 the
+police-vs-none 0.606 -> 0.532) because it moved the model toward
+crediting police transport less often, whereas the reference labels more
+often code police-activated/accompanied EMS psych transports as category
+1 rather than 2. The 1-vs-2 boundary rests on ambiguous documentation, on
+which the two human adjudicators also disagreed, and at n=50 the
 change was below the sampling-noise floor (a same-prompt v1.0 rerun swung
 binary kappa 0.61->0.73 across two 50-chart draws). Reverted to v1.0 and
 LOCKED for the held-out evaluation. v1.1 text is preserved in git history
