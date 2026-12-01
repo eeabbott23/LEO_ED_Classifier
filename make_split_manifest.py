@@ -33,10 +33,10 @@ def keys_of(jsonl):
 dc = None
 for enc in ("utf-8", "utf-8-sig", "cp1252", "latin-1"):
     try:
-        dc = pd.read_csv("kappa_overlap_list.csv", encoding=enc); break
+        dc = pd.read_csv("double_coded_keys.csv", encoding=enc); break
     except UnicodeDecodeError:
         continue
-assert dc is not None, "could not read kappa_overlap_list.csv"
+assert dc is not None, "could not read double_coded_keys.csv"
 dc_keys = set(pd.to_numeric(dc["EncounterKey"], errors="coerce").dropna().astype(int))
 
 eval_keys = keys_of(sorted(glob.glob("outputs/predictions_EVAL_v1.0_*.jsonl"))[-1])

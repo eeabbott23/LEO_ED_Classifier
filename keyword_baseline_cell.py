@@ -14,7 +14,7 @@ import pandas as pd
 
 NOTES_FILE = "full_cohort_notes.csv"  # local notes extract (never committed)
 NOTE_TYPE_EXCLUDE = {"Discharge Instructions", "Attestation"}
-GOLD_FILE, GOLD_COL = "police_random_10pct_updated_07_08_26.csv", "LEO-Transport?"
+GOLD_FILE, GOLD_COL = "gold_standard.csv", "LEO-Transport?"
 
 def load_csv(p):
     for enc in ("utf-8", "utf-8-sig", "cp1252", "latin-1"):

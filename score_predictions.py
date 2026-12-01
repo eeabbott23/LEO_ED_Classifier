@@ -2,7 +2,7 @@
 """Reproduce the manuscript's Tables 4-6 from a predictions JSONL + gold CSV.
 
   python score_predictions.py outputs/predictions_EVAL_v1.0_*.jsonl \\
-      police_random_10pct_updated_07_08_26.csv --label-col "LEO-Transport?"
+      gold_standard.csv --label-col "LEO-Transport?"
 
 Read-only. Runs on Minerva (needs the gold file); published so every reported
 number is regenerable from the archived artifacts.

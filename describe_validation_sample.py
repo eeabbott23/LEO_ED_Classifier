@@ -22,14 +22,14 @@ import pandas as pd
 SUPPRESS_SMALL = os.environ.get("SUPPRESS_SMALL", "1") != "0"
 DATA_DIR = Path(os.environ.get("DATA_DIR", "."))
 OUT = Path(os.environ.get("OUTPUT_DIR", "./outputs")); OUT.mkdir(exist_ok=True)
-GOLD_FILE = os.environ.get("GOLD_STANDARD_FILE", "police_random_10pct_updated_07_08_26.csv")
+GOLD_FILE = os.environ.get("GOLD_STANDARD_FILE", "gold_standard.csv")
 GOLD_COL = os.environ.get("GOLD_LABEL_COL", "LEO-Transport?")
 # Full flagged-cohort file (one row per encounter: demographics, site, year).
 # Set FLAT_FILE to its path if the search below does not find it.
 FLAT_FILE = os.environ.get("FLAT_FILE", "")
 if not FLAT_FILE:
-    _hits = sorted({h for pat in ("fullcohortpolice*", "**/fullcohortpolice*",
-                                  "../fullcohortpolice*", "../**/fullcohortpolice*")
+    _hits = sorted({h for pat in ("full_cohort_flat*", "**/full_cohort_flat*",
+                                  "../full_cohort_flat*", "../**/full_cohort_flat*")
                     for h in glob.glob(str(DATA_DIR / pat), recursive=True)
                     if not h.endswith((".ipynb", ".py"))})
     if not _hits:
@@ -93,7 +93,7 @@ def find(df, *pats):
 # ---- load ----------------------------------------------------------------
 gold = intkey(normkey(load(DATA_DIR / GOLD_FILE)))
 gold["gold"] = pd.to_numeric(gold[GOLD_COL], errors="coerce").astype("Int64")
-dc = intkey(normkey(load(DATA_DIR / "kappa_overlap_list.csv")))
+dc = intkey(normkey(load(DATA_DIR / "double_coded_keys.csv")))
 dc_keys = set(dc[KEY].astype(int))
 ev = intkey(jsonl(sorted(glob.glob(str(OUT / "predictions_EVAL_v1.0_*.jsonl")))[-1]))
 eval_keys = set(ev[KEY].astype(int))
