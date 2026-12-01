@@ -3,7 +3,8 @@
 LLM classifier separating police transport, police–EMS co-transport, and
 false-positive flags among LEO-flagged emergency department encounters, using
 enum-constrained structured outputs against free-text ED notes. Companion code
-repository for the methods manuscript (citation/DOI added on publication).
+repository for the methods article: Abbott EE, Zhuo X, Apakama D, et al.
+*JAMIA Open*. 2026. https://doi.org/10.1093/jamiaopen/ooag229 (see `CITATION.cff`).
 Design, operational definitions, and validation strategy: `docs/approach.md`.
 
 ## Locked artifacts (v1.0)

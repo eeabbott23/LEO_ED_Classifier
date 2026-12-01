@@ -1,0 +1,58 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+type: software
+title: "LEO_ED_Classifier: large language model classifier to adjudicate law enforcement transport among EHR-flagged emergency department encounters"
+abstract: "Locked v1.0 classifier code, verbatim system prompt and output schema, analysis scripts, and fully synthetic example charts accompanying the JAMIA Open methods article. Contains no patient data."
+version: 1.0.0
+date-released: 2026-12-01
+license: MIT
+repository-code: "https://github.com/eeabbott23/LEO_ED_Classifier"
+keywords:
+  - large language models
+  - natural language processing
+  - chart abstraction
+  - law enforcement
+  - emergency medicine
+authors:
+  - family-names: Abbott
+    given-names: Ethan E.
+    affiliation: Icahn School of Medicine at Mount Sinai
+  - family-names: Zhuo
+    given-names: Xinran
+    affiliation: Icahn School of Medicine at Mount Sinai
+  - family-names: Apakama
+    given-names: Donald
+    affiliation: Icahn School of Medicine at Mount Sinai
+  - family-names: Ezenkwele
+    given-names: Ugo A.
+    affiliation: Icahn School of Medicine at Mount Sinai
+  - family-names: Richardson
+    given-names: Lynne D.
+    affiliation: Icahn School of Medicine at Mount Sinai
+  - family-names: Nadkarni
+    given-names: Girish N.
+    affiliation: Icahn School of Medicine at Mount Sinai
+  - family-names: Khatri
+    given-names: Utsha G.
+    affiliation: Perelman School of Medicine, University of Pennsylvania
+preferred-citation:
+  type: article
+  title: "Development and internal validation of a large language model classifier to adjudicate law enforcement transport among electronic health record-flagged emergency department encounters"
+  journal: JAMIA Open
+  year: 2026
+  doi: 10.1093/jamiaopen/ooag229
+  authors:
+    - family-names: Abbott
+      given-names: Ethan E.
+    - family-names: Zhuo
+      given-names: Xinran
+    - family-names: Apakama
+      given-names: Donald
+    - family-names: Ezenkwele
+      given-names: Ugo A.
+    - family-names: Richardson
+      given-names: Lynne D.
+    - family-names: Nadkarni
+      given-names: Girish N.
+    - family-names: Khatri
+      given-names: Utsha G.
